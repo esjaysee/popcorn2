@@ -326,7 +326,7 @@ if ($args -eq "about"){
 
 
 #########################################################################################################
-#  FIX ARGUMENT                                                                                         #
+#  FIXNAMES ARGUMENT                                                                                         #
 #########################################################################################################
 if ($args -eq "fixnames"){
     Write-Output "Popcorn is attempting to fix Invalid naming formats..." | woBlue
@@ -361,9 +361,9 @@ if ($args -eq "fixnames"){
         exit}
 
 #########################################################################################################
-#  INSTALL ARGUMENT                                                                                     #
+#  GETPOPCORN ARGUMENT                                                                                     #
 #########################################################################################################
-if ($args -eq "install"){
+if ($args -eq "getpopcorn"){
     Write-Output "Popcorn will download and install the following depenecies:" | woWhite
     Write-Output "-----------------------------------------------------------" | woWhite
     Write-Output "Chocolatey Package Manager" | woWhite
@@ -397,7 +397,43 @@ if ($args -eq "install"){
 
 
 #########################################################################################################
-#  TRAILERS ARGUMENT                                                                                    #
+#  GETSERVER ARGUMENT                                                                                     #
+#########################################################################################################
+if ($args -eq "getserver"){
+    Write-Output "Popcorn will download and install the following software:" | woWhite
+    Write-Output "-----------------------------------------------------------" | woWhite
+    Write-Output "Chocolatey Package Manager" | woWhite
+    Write-Output " - used to download and install dependencies." | woGray
+    Write-Output ""
+    Write-Output "YT-DLP" | woWhite
+    Write-Output " - used to download trailers from youtube." | woGray
+    Write-Output ""
+    Write-Output "FFMPEG" | woWhite
+    Write-Output " - used to make the trailers watchable." | woGray
+    Write-Output ""
+    Write-Output "Nano" | woWhite
+    Write-Output " - used to make edits to the script via Powershell." | woGray
+    Write-Output ""
+    Write-Output ""
+    $title    = ''
+    $question = 'Do you want to continue and install the dependencies?'
+    $choices  = '&Yes', '&No'
+
+    $decision = $Host.UI.PromptForChoice($title, $question, $choices, 0)
+    if ($decision -eq 0) {
+        Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
+        Start-Process -FilePath powershell.exe -ArgumentList {choco install ffmpeg yt-dlp nano jellyfin radarr sonarr lidarr prowlarr caddy qbittorrent nssm php php-service python --pre} -verb RunAs
+        Write-Output "Dependecies successfully installed." | woBlue
+        exit
+    }
+    else {
+        Write-Output "Cancelled by User." | woRed
+        }
+    }
+
+    
+#########################################################################################################
+#  GETTRAILERS ARGUMENT                                                                                    #
 #########################################################################################################
 else{
 if ($args -eq "gettrailers"){
