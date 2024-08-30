@@ -422,7 +422,7 @@ if ($args -eq "getserver"){
     $decision = $Host.UI.PromptForChoice($title, $question, $choices, 0)
     if ($decision -eq 0) {
         Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
-        Start-Process -FilePath powershell.exe -ArgumentList {choco install ffmpeg yt-dlp nano jellyfin radarr sonarr lidarr prowlarr caddy qbittorrent thorium nssm php php-service python --pre git.install} -verb RunAs
+        Start-Process -FilePath powershell.exe -ArgumentList {choco install ffmpeg yt-dlp nano jellyfin radarr sonarr lidarr prowlarr caddy qbittorrent 7zip.install thorium nssm php php-service python --pre git.install} -verb RunAs
         Write-Output "Dependecies successfully installed." | woBlue
         exit
     }
