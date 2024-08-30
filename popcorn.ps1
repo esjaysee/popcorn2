@@ -1,21 +1,4 @@
 #########################################################################################################
-#                             
-#   ____    _____   ____    ____     _____   ____    __  __          ___            
-#  /\  _`\ /\  __`\/\  _`\ /\  _`\  /\  __`\/\  _`\ /\ \/\ \       /'___`\          
-#  \ \ \L\ \ \ \/\ \ \ \L\ \ \ \/\_\\ \ \/\ \ \ \L\ \ \ `\\ \     /\_\ /\ \         
-#   \ \ ,__/\ \ \ \ \ \ ,__/\ \ \/_/_\ \ \ \ \ \ ,  /\ \ , ` \    \/_/// /__        
-#    \ \ \/  \ \ \_\ \ \ \/  \ \ \L\ \\ \ \_\ \ \ \\ \\ \ \`\ \      // /_\ \       
-#     \ \_\   \ \_____\ \_\   \ \____/ \ \_____\ \_\ \_\ \_\ \_\    /\______/       
-#      \/_/    \/_____/\/_/    \/___/   \/_____/\/_/\/ /\/_/\/_/    \/_____/        
-#                                                                                   
-#                                                                                   
-
-#                                  https://github.com/esjaysee/popcorn                                  #
-#                                                                                                       #
-#########################################################################################################
-
-
-#########################################################################################################
 #  MANDATORY SETTINGS                                                                                   #
 #########################################################################################################
 $libraryRoot = "j:\movies"
@@ -69,9 +52,13 @@ $ytdlpQuality = "vcodec:h264,fps,res,acodec:m4a"
 #########################################################################################################
 #  SCRIPT                                                                                               #
 #########################################################################################################
-$Version = "2.00"
+$app = "Popcorn"
+$ver = "2.00"
+$cdr = "Esjaysee"
+$web ="https://www.github.com/esjaysee/popcorn2"
+$lgl = "GPL3 License, No warranty, No Liability, No Fucks Given"
 Add-Type -AssemblyName System.Web
-$Host.UI.RawUI.WindowTitle = "popcorn $Version"
+$Host.UI.RawUI.WindowTitle = "$app $ver"
 $MyInvocation.MyCommand.Path | Split-Path | Push-Location
 $ytParams = @{
     $ytLanguage=[pscustomobject]@{UseOriginalMovieName=$true; SearchKeywords=$ytKeyword1};
@@ -83,17 +70,9 @@ $ytParams = @{
 #  FUNCTIONS                                                                                            #
 #########################################################################################################
 function Write-Color([String[]]$Text, [ConsoleColor[]]$Color = "White", [int]$StartTab = 0, [int] $LinesBefore = 0,[int] $LinesAfter = 0, [string] $LogFile = "", $TimeFormat = "yyyy-MM-dd HH:mm:ss") {
-    # version 0.2
-    # - added logging to file
-    # version 0.1
-    # - first draft
-    # 
-    # Notes:
-    # - TimeFormat https://msdn.microsoft.com/en-us/library/8kb3ddd4.aspx
-
     $DefaultColor = $Color[0]
-    if ($LinesBefore -ne 0) {  for ($i = 0; $i -lt $LinesBefore; $i++) { Write-Host "`n" -NoNewline } } # Add empty line before
-    if ($StartTab -ne 0) {  for ($i = 0; $i -lt $StartTab; $i++) { Write-Host "`t" -NoNewLine } }  # Add TABS before text
+    if ($LinesBefore -ne 0) {  for ($i = 0; $i -lt $LinesBefore; $i++) { Write-Host "`n" -NoNewline } } 
+    if ($StartTab -ne 0) {  for ($i = 0; $i -lt $StartTab; $i++) { Write-Host "`t" -NoNewLine } }  
     if ($Color.Count -ge $Text.Count) {
         for ($i = 0; $i -lt $Text.Length; $i++) { Write-Host $Text[$i] -ForegroundColor $Color[$i] -NoNewLine } 
     } else {
@@ -101,7 +80,7 @@ function Write-Color([String[]]$Text, [ConsoleColor[]]$Color = "White", [int]$St
         for ($i = $Color.Length; $i -lt $Text.Length; $i++) { Write-Host $Text[$i] -ForegroundColor $DefaultColor -NoNewLine }
     }
     Write-Host
-    if ($LinesAfter -ne 0) {  for ($i = 0; $i -lt $LinesAfter; $i++) { Write-Host "`n" } }  # Add empty line after
+    if ($LinesAfter -ne 0) {  for ($i = 0; $i -lt $LinesAfter; $i++) { Write-Host "`n" } } 
     if ($LogFile -ne "") {
         $TextToFile = ""
         for ($i = 0; $i -lt $Text.Length; $i++) {
@@ -273,16 +252,15 @@ if(Test-Path Env:radarr_eventtype) {
 #####################################################################################################
 Clear-Host
 Write-Output ""
-write-output "  8888888b.   .d88888b.  8888888b.   .d8888b.   .d88888b.  8888888b.  888b    888" | woBlue
-write-output "  888   Y88b d88P   Y88b 888   Y88b d88P  Y88b d88P   Y88b 888   Y88b 8888b   888" | woBlue
-write-output "  888    888 888     888 888    888 888    888 888     888 888    888 88888b  888" | woBlue
-write-output "  888   d88P 888     888 888   d88P 888        888     888 888   d88P 888Y88b 888" | woBlue
-write-output "  8888888P   888     888 8888888P   888        888     888 8888888P   888 Y88b888" | woBlue
-write-output "  888        888     888 888        888    888 888     888 888 T88b   888  Y88888" | woBlue
-write-output "  888        Y88b. .d88P 888        Y88b  d88P Y88b. .d88P 888  T88b  888   Y8888" | woBlue
-write-output "  888          Y88888P   888          Y8888P     Y88888P   888   T88b 888    Y888" | woBlue
+write-output "   ________  ________  ________  ________  ________  ________  ________            _______   "  | woBlue
+write-output "  |\   __  \|\   __  \|\   __  \|\   ____\|\   __  \|\   __  \|\   ___  \         /  ___  \    " | woBlue
+write-output "  \ \  \|\  \ \  \|\  \ \  \|\  \ \  \___|\ \  \|\  \ \  \|\  \ \  \\ \  \       /__/|_/  /|  " | woBlue
+write-output "   \ \   ____\ \  \\\  \ \   ____\ \  \    \ \  \\\  \ \   _  _\ \  \\ \  \      |__|//  / /   " | woBlue
+write-output "    \ \  \___|\ \  \\\  \ \  \___|\ \  \____\ \  \\\  \ \  \\  \\ \  \\ \  \         /  /_/__  " | woBlue
+write-output "     \ \__\    \ \_______\ \__\    \ \_______\ \_______\ \__\\ _\\ \__\\ \__\       |\________\" | woBlue
+write-output "      \|__|     \|_______|\|__|     \|_______|\|_______|\|__|\|__|\|__| \|__|        \|_______|" | woBlue
 Write-Output ""
-write-output "###################################################################################" | woGray
+write-output "##################################################################################################" | woGray
 write-output ""                                                                                  
 
 
@@ -337,11 +315,11 @@ if ($args -eq "help"){
 #  ABOUT ARGUMENT                                                                                       #
 #########################################################################################################
 if ($args -eq "about"){
-    Write-Output "Popcorn - The Powershell Movie Companion Script" | woWhite
-    Write-Output "Version $version" | woWhite
-    Write-Output "Made by Esjaysee" | woWhite
-    Write-Output "https://www.github.com/esjaysee/popcorn" | woWhite
-    Write-Output "GPL3 License, No warranty, No Liability, No Fucks Given." | woWhite
+    Write-Output "$app $ver" | woWhite
+    Write-Output "Version $ver" | woWhite
+    Write-Output "Made by $cdr" | woWhite
+    Write-Output "$www" | woWhite
+    Write-Output "$lgl" | woWhite
     Write-Output ""
     exit
 }
