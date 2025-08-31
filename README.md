@@ -14,6 +14,7 @@
 - Added YT-DLP Directory setting.
 - Removed Edit flag.
 - Moved the Editable Settings to the very top of the Script.
+- Added the ability to retry downloading if the first attempt fails.
 
 ### ✔️ Requirements
 - YT-DLP
