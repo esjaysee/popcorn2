@@ -6,16 +6,20 @@
 ### 📝 Changes
 - No longer using TMDB API to search.
 - Now strips characters from the filename and searches YouTube directly via YouTubeAPI v3.
-- Removed name fix as it is no longer needed by removing TMDB API.
+- Removed the Name Fix flag as it is no longer needed by removing TMDB API and changing how it searches.
 - Changed Status Messages.
-- Added customizable timeout to avoid throttling.
-- Added the option to use a Cookies.txt or to pull Cookies from the Browser via YT-DLP.
+- Added customizable timeout setting to avoid throttling.
+- Added a settings for the option to use a Cookies.txt or to pull Cookies from the Browser via YT-DLP.
+- Removed the Install flag.
+- Added YT-DLP Directory setting.
+- Removed Edit flag.
+- Moved the Editable Settings to the very top of the Script.
 
 ### ✔️ Requirements
 - YT-DLP
 - YouTubeAPI v3
 - Powershell 5+
-- A movie library with the naming convention {Movie Title} ({Release Year}), example: Fall Guy (2024).
+- A movie library with the naming convention {Movie Title} ({Release Year}), example: Fall Guy (2024), although it has found the correct trailer a few times for movies with a different naming convention as long as it's close to that format since I removed the TMDB search.
 <br/>
 
 ### ⚙️ Installation
