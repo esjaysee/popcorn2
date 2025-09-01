@@ -10,12 +10,12 @@ Introducing Popcorn2, The Powershell Automated Movie Trailer Downloader.  Just l
 - Changed Status Messages.
 - Added customizable timeout setting to avoid throttling.
 - Added a settings for the option to use a Cookies.txt or to pull Cookies from the Browser via YT-DLP.
-- Removed the Install flag.
+- Removed the Install flag.  I'm going to assume you have the required software and keys.  If not guides are provided below.
 - Added YT-DLP Directory setting.
-- Removed Edit flag.
+- Removed Edit flag.  Now you'll have to open the script in an external text editor.
 - Moved the Editable Settings to the very top of the Script.
 - Now it will retry downloading once if the first attempt fails.
-- Added new Log format.  Script will show a general summary at the end but will print all data to a file.
+- Added new Log format.  Script will show a general summary at the end but will write itemized details to a text file.
 - Added YouTube and YT-DLP error message visibility for more transparency as to whats going on to help you troubleshoot errors.
 
 ### ✔️ Requirements
@@ -32,8 +32,8 @@ Introducing Popcorn2, The Powershell Automated Movie Trailer Downloader.  Just l
 - Now you will need to edit the settings.<br/>
 - Navigate to the folder you saved Popcorn2 in and open it in a text editor like Notepad.
 - You must change the following settings for Popcorn2 to work:<br/>
-  - ``$libraryRoot = "C:\Your\Movie\Collection"``<br/>
-  Change C:\Your\Movie\Collection to the parent directory of your movie collection.
+  - ``$mediaRoot = "C:\Your\Movie\Collection"``<br/>
+  Change C:\Your\Movie\Collection to the parent directory of your movie collection.<br/>For example if your movies are stored like this: M:\media\movies\movietitle (year)\files.<br/>You would set that to M:\media\movies.
   - ``$ytdlpCookies = "edge"``<br/>
   Change this to whatever browser would have your YouTube/Google Cookies.<br/>YT-DLP currently supports cookies from the following browsers:<br/>brave, chrome, chromium, edge, firefox, 
 opera, safari, vivaldi, whale.
