@@ -16,6 +16,8 @@
 - Removed Edit flag.
 - Moved the Editable Settings to the very top of the Script.
 - Now it will retry downloading once if the first attempt fails.
+- Added new Log format.  Script will show a general summary at the end but will print all data to a file.
+- Added YouTube and YT-DLP error message visibility for more transparency as to whats going on to help you troubleshoot errors.
 
 ### ✔️ Requirements
 - YT-DLP
