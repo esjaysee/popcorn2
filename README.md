@@ -4,6 +4,7 @@
 <br/><br/>
 
 ### 📝 Changes
+- Complete rewrite from scratch.
 - No longer using TMDB API to search.
 - Now searches YouTube directly via YouTubeAPI v3.
 - Removed the Name Fix flag as it is no longer needed by removing TMDB API and changing how it searches.
@@ -14,7 +15,7 @@
 - Added YT-DLP Directory setting.
 - Removed Edit flag.
 - Moved the Editable Settings to the very top of the Script.
-- Added the ability to retry downloading if the first attempt fails.
+- Now it will retry downloading once if the first attempt fails.
 
 ### ✔️ Requirements
 - YT-DLP
