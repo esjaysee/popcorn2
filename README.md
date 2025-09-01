@@ -10,7 +10,7 @@ Introducing Popcorn2, The Powershell Automated Movie Trailer Downloader.  Just l
 - Changed Status Messages.
 - Added customizable timeout setting to avoid throttling.
 - Added a settings for the option to use a Cookies.txt or to pull Cookies from the Browser via YT-DLP.
-- Removed the Install flag.  I'm going to assume you have the required software and keys.  If not guides are provided below.
+- Removed the Install flag.  I'm going to assume you have the required software and keys.  If not, guides are provided.
 - Added YT-DLP Directory setting.
 - Removed Edit flag.  Now you'll have to open the script in an external text editor.
 - Moved the Editable Settings to the very top of the Script so they are easier to locate and edit.
