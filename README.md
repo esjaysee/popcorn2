@@ -1,5 +1,5 @@
 # 🍿 POPCORN2
-  The Powershell Movie Companion Script.<br/>
+  The Powershell Automated Movie Trailer Downloader.<br/>
   Introducing Popcorn2.  Popcorn2 can be used to add trailers to your movie collection and it can also be triggered by Radarr to keep your trailers up to date with your recent additions.<br/>
 <br/><br/>
 
