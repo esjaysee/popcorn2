@@ -5,7 +5,7 @@
 
 ### 📝 Changes
 - No longer using TMDB API to search.
-- Now strips characters from the filename and searches YouTube directly via YouTubeAPI v3.
+- Now searches YouTube directly via YouTubeAPI v3.
 - Removed the Name Fix flag as it is no longer needed by removing TMDB API and changing how it searches.
 - Changed Status Messages.
 - Added customizable timeout setting to avoid throttling.
