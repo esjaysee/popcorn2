@@ -19,9 +19,9 @@
 
 ### ✔️ Requirements
 - YT-DLP
-- FFMPEG 
-- YouTubeAPI v3
+- FFMPEG
 - Powershell 5+
+- YouTube API Key
 - A movie library with the naming convention {Movie Title} ({Release Year}), example: Fall Guy (2024), although it has found the correct trailer a few times for movies with a different naming convention as long as it's close to that format since I removed the TMDB search.
 <br/>
 
