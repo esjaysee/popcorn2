@@ -13,7 +13,7 @@ Introducing Popcorn2, The Powershell Automated Movie Trailer Downloader.  Just l
 - Removed the Install flag.  I'm going to assume you have the required software and keys.  If not guides are provided below.
 - Added YT-DLP Directory setting.
 - Removed Edit flag.  Now you'll have to open the script in an external text editor.
-- Moved the Editable Settings to the very top of the Script.
+- Moved the Editable Settings to the very top of the Script so they are easier to locate and edit.
 - Now it will retry downloading once if the first attempt fails.
 - Added new Log format.  Script will show a general summary at the end but will write itemized details to a text file.
 - Added YouTube and YT-DLP error message visibility for more transparency as to whats going on to help you troubleshoot errors.
