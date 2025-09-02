@@ -17,8 +17,8 @@ Introducing Popcorn2, The Powershell Automated Movie Trailer Downloader.  Just l
 - Now it will retry downloading once if the first attempt fails.
 - Added new Log format.  Script will show a general summary at the end but will write itemized details to a text file.
 - Added YouTube and YT-DLP error message visibility for more transparency as to whats going on to help you troubleshoot errors.
-- Removed the About flag, the information is now in this repo under About.md.
-- Removed the Help flag, the help section has moved to this repo under Help.md.
+- Removed the About flag, the information is now in this repo under 'ABOUT.md'.
+- Removed the Help flag, the help section has moved to this repo under 'HELP.md'.
 
 ### ✔️ Requirements
 - YT-DLP
