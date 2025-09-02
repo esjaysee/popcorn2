@@ -2,7 +2,7 @@
 Introducing Popcorn2, The Powershell Automated Movie Trailer Downloader.  Just like the original Popcorn, Popcorn2 can be used to add trailers to your movie collection and it can also be triggered by Radarr to keep your trailers up to date with your recent additions.  The difference is this does not utilize TMDB anymore and is no longer a Fork but all new code with a focus purely on trailers (for now).<br/>
 <br/><br/>
 
-### 📝 Changes to Popcorn2
+### 📝 Changes to Popcorn
 - Complete rewrite from scratch.  Simplified it and added more end user control over variables.
 - No longer using TMDB API to search.
 - Now searches YouTube directly via YouTubeAPI v3.
