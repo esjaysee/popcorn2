@@ -8,7 +8,7 @@ Introducing Popcorn2, The Powershell Automated Movie Trailer Downloader.  Just l
 - Now searches YouTube directly via YouTubeAPI v3.
 - Removed the Name Fix flag as it is no longer needed by removing TMDB API and changing how it searches.
 - Changed Status Messages.
-- Added customizable timeout setting to avoid throttling.
+- Added customizable timeout setting to help avoid throttling or flagging, basically try and look more human and less bot.
 - Added a settings for the option to use a Cookies.txt or to pull Cookies from the Browser via YT-DLP.
 - Removed the Install flag.  I'm going to assume you have the required software and keys.  If not, guides are provided.
 - Added YT-DLP Directory setting.
@@ -17,7 +17,7 @@ Introducing Popcorn2, The Powershell Automated Movie Trailer Downloader.  Just l
 - Now it will retry downloading once if the first attempt fails.
 - Added new Log format.  Script will show a general summary at the end but will write itemized details to a text file.
 - Added YouTube and YT-DLP error message visibility for more transparency as to whats going on to help you troubleshoot errors.
-- Removed the About flag, the information is now in this reponunder About.md.
+- Removed the About flag, the information is now in this repo under About.md.
 - Removed the Help flag, the help section has moved to this repo under Help.md.
 
 ### ✔️ Requirements
