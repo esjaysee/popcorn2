@@ -1,5 +1,5 @@
-# 🍿 POPCORN2
-Introducing Popcorn 9.0 Why 9.0? Two reasons, because people treat it like it's cursed and skips it, and two....fuck you.. 
+# 🌭 Snackbar
+Introducing Snackbar!  The Powershell Jellyfin Companion.
 <br/><br/>
 
 ### 📝 Changes to Popcorn
