@@ -1,7 +1,7 @@
 ┏┓┏┓┏┓┏┓┏┓┳┓┳┓
 ┃┃┃┃┃┃┃ ┃┃┣┫┃┃
 ┣┛┗┛┣┛┗┛┗┛┛┗┛┗   
-Introducing Snackbar!  The Powershell Jellyfin Companion.
+The Powershell Jellyfin Companion.
 <br/><br/>
 
 ### 📝 Changes to Popcorn
