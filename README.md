@@ -1,4 +1,6 @@
-# 🌭 Snackbar
+┏┓┏┓┏┓┏┓┏┓┳┓┳┓
+┃┃┃┃┃┃┃ ┃┃┣┫┃┃
+┣┛┗┛┣┛┗┛┗┛┛┗┛┗   
 Introducing Snackbar!  The Powershell Jellyfin Companion.
 <br/><br/>
 
