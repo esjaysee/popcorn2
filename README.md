@@ -1,4 +1,4 @@
-
+[!alt text](banner.png)
 The Powershell Jellyfin Companion.
 <br/><br/>
 
