@@ -1,8 +1,7 @@
-<img src="https://pcrn.xo.je/banner.png" height="250" width="700"/>
-The Powershell Jellyfin Companion.
-<br/><br/>
+<img src="https://pcrn.xo.je/banner.png" height="300" width="700"/>
+<br/>
 
-### 🕵️ About Popcorn
+### 🍿 About Popcorn
 Popcorn started as a Movie Trailer grabber.  Then I created a few accessory scripts to help manage and  maintain my libraries, then my users and then pretty much anything else I could think of to make my Jellylife easier.
 
 ### 🧾 Requirements
@@ -14,5 +13,5 @@ Popcorn started as a Movie Trailer grabber.  Then I created a few accessory scri
 - Gave Popcorn a 'Logo'.
 - Complete rewrite of everything.
 - Changed the 'Splash'.
-- Changed settings from inside the script, to an external Settings.json.
+- Changed settings location from inside the script, to an external Settings.json.
 - Added a 'Duplicate Manager'.
