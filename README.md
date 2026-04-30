@@ -1,4 +1,4 @@
-[!alt text](banner.png)
+<img src="https://pcrn.xo.je/banner.png" height="250" width="700"/>
 The Powershell Jellyfin Companion.
 <br/><br/>
 
