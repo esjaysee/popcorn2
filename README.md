@@ -3,7 +3,7 @@ The Powershell Jellyfin Companion.
 <br/><br/>
 
 ### 🕵️ About Popcorn
-Popcorn started as a Movie Trailer grabber.  Then I created a few accessory scripts to help manage, maintain my libraries, then my users and then pretty much anything else I could think of to make my Jellylife easier.
+Popcorn started as a Movie Trailer grabber.  Then I created a few accessory scripts to help manage and  maintain my libraries, then my users and then pretty much anything else I could think of to make my Jellylife easier.
 
 ### 🧾 Requirements
 - Windows 10 +
