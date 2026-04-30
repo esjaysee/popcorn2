@@ -11,6 +11,7 @@ Popcorn started as a Movie Trailer grabber.  Then I created a few accessory scri
 - Jellyfin 10.11.x +
 
 ### 📝 Changes to Popcorn
+- Gave Popcorn a 'Logo'.
 - Complete rewrite of everything.
 - Changed the 'Splash'.
 - Changed settings from inside the script, to an external Settings.json.
