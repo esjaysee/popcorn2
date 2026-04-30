@@ -1,5 +1,4 @@
 <img src="https://pcrn.xo.je/banner.png" height="300" width="700"/>
-<br/>
 
 ### 🍿 About Popcorn
 Popcorn started as a Movie Trailer grabber.  Then I created a few accessory scripts to help manage and  maintain my libraries, then my users and then pretty much anything else I could think of to make my Jellylife easier.
