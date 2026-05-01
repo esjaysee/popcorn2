@@ -10,7 +10,13 @@ Popcorn started as a Movie Trailer grabber.  Then I created a few accessory scri
 
 ### 📝 Changes to Popcorn
 - Gave Popcorn a 'Logo'.
-- Complete rewrite of everything.
-- Changed the 'Splash'.
-- Changed settings location from inside the script, to an external Settings.json.
-- Added a 'Duplicate Manager'.
+- Popcorn.ps1 now functions as a 'Launcher'.
+- Added a more detailed output to everything.
+- Moved Popcorn settings location from inside the Popcorn.ps1 to an external file 'settings.json'.
+- Added a bunch of 'features' that are now separated into their own script and stored in a subfolder.
+  - Added multiple file management tools:
+    - 'Duplicate Manager'
+    - 'Playlist Remover'
+    - 'Orphaned Entry Finder'
+    - 'File Renamer'
+  
