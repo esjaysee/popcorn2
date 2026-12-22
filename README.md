@@ -44,7 +44,7 @@ flowchart TD
     F --> G["Download via yt-dlp"]
 
     E --> H["Auth via MediaBrowser Token header"]
-    H --> I["Query VirtualFolders and paginated /Items"]
+    H --> I["Query VirtualFolders and paginated /Items. Apply PathMaps if needed."]
     I --> J["Skip folders with existing *-trailer* file"]
     J --> G
 
