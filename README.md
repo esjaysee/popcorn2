@@ -99,7 +99,7 @@ flowchart TD
     ApiKey                    = ""   # Falls back to $env:JELLYFIN_API_KEY, then interactive prompt
     LibraryNames              = @("Movies")  # Use @() to auto-select all movie libraries
 
-    # Optional drive mapping: Leave it blank inbetween the {} if you don't require Path Map.
+    # Optional drive mapping: Leave blank inbetween the {} if you don't require Path Mapping.
     Jellyfin/Radarr path (left) -> local path (right)
     PathMaps                  = @{
         "C:\media\movies" = "D:\media\movies"
