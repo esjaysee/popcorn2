@@ -2,7 +2,7 @@
 
 **Dual-mode movie trailer automation for Jellyfin 12+ and Radarr**
 
-*Local-first PowerShell script powered by `yt-dlp`, `FFmpeg`, and `Deno` - this time YouTube Data API keys NOT required.*
+*Local-first PowerShell script powered by `yt-dlp`, `FFmpeg`, and `Deno`*
 
 [Overview](#overview) | [Architecture](#architecture) | [Quick Start](#quick-start) | [Configuration](#configuration) | [Usage](#usage) | [Radarr Integration](#radarr-integration) | [Troubleshooting](#troubleshooting)
 
@@ -10,7 +10,7 @@
 
 ## Overview
 
-Popcorn automates local movie trailer acquisition for self-hosted media servers without external API quotas or third-party metadata plugins. A single script (`popcorn.ps1`) handles both real-time **Radarr** post-import hooks and manual or scheduled **Jellyfin 12+** library scans, backed by a declarative PowerShell data config (`config.psd1`) and a self-contained prerequisite installer (`req.ps1`).
+Popcorn automates local movie trailer acquisition for self-hosted media servers without external API quotas or third-party metadata plugins, the only API key required is for Jellyfin. A single script (`popcorn.ps1`) handles both real-time **Radarr** post-import hooks and manual or scheduled **Jellyfin 12+** library scans, backed by a declarative PowerShell data config (`config.psd1`) and a self-contained prerequisite installer (`inc.ps1`).
 
 | Capability | Description |
 | :--- | :--- |
@@ -18,17 +18,16 @@ Popcorn automates local movie trailer acquisition for self-hosted media servers 
 | **Jellyfin 12+ Native** | Authenticates with the `Authorization: MediaBrowser Token="..."` header and auto-discovers folders from `/Library/VirtualFolders`. |
 | **Multi-PC Path Mapping** | Translates mapped drive prefixes between your Jellyfin/Radarr server and the script host using longest-prefix-first `PathMaps`. |
 | **Live Telemetry Bars** | Real-time console progress bars for `yt-dlp` downloads, `FFmpeg`/`ffprobe` stream-copy merges, API pagination, and batch cooldowns. |
-| **Zero-Friction Setup** | `req.ps1` installs and updates `yt-dlp`, `FFmpeg`, `ffprobe`, and `Deno` via `winget` or SHA-256 verified portable downloads. |
+| **Zero-Friction Setup** | `inc.ps1` installs and updates `yt-dlp`, `FFmpeg`, `ffprobe`, and `Deno` via `winget` or SHA-256 verified portable downloads. |
 | **Throttle and Fault Resilient** | Includes `ejs:github` remote components, cookie authentication, configurable cooldowns, and automatic format/Python fallback retries. |
 
 ### Repository Contents
 
 | File | Role | Notes |
 | :--- | :--- | :--- |
-| `req.ps1` | **Prerequisite Installer and Updater** | Installs/updates `yt-dlp`, `FFmpeg`/`ffprobe`, and `Deno`; audits `PATH` via `where.exe`. |
+| `inc.ps1` | **Prerequisite Installer and Updater** | Installs/updates `yt-dlp`, `FFmpeg`/`ffprobe`, and `Deno`; audits `PATH` via `where.exe`. |
 | `config.psd1` | **External Configuration** | Native PowerShell data file - supports `#` comments and single-backslash Windows paths. |
 | `popcorn.ps1` | **Main Trailer Grabber** | Dual-mode automation for Radarr custom scripts and Jellyfin library scans. |
-| `popcorn.log` | **Runtime Log** | Auto-created as ASCII in the script directory (append-only; non-fatal on write errors). |
 
 ---
 
@@ -63,17 +62,17 @@ flowchart TD
 1. **Install or update prerequisites**
 
    ```powershell
-   .\req.ps1
+   .\inc.ps1
    ```
 
-   `req.ps1` automatically selects `Direct` (if `.\bin\yt-dlp.exe` already exists), `Winget` (if available), or `Direct` portable downloads into `.\bin`.
+   `inc.ps1` automatically selects `Direct` (if `.\bin\yt-dlp.exe` already exists), `Winget` (if available), or `Direct` portable downloads into `.\bin`.
 
    > [!NOTE]
-   > If `req.ps1` modifies your User `PATH`, **close and reopen PowerShell** before running `popcorn.ps1`.
+   > If `inc.ps1` modifies your User `PATH`, **close and reopen PowerShell** before running `popcorn.ps1`.
 
 2. **Configure `config.psd1`**
 
-   Keep `config.psd1` in the same directory as `popcorn.ps1`. Set your `JellyfinUrl`, `ApiKey` (or `$env:JELLYFIN_API_KEY`), `LibraryNames`, and any `PathMaps`.
+   Keep `config.psd1` in the same directory as `popcorn.ps1`. Set your `JellyfinUrl`, `ApiKey`, `LibraryNames`, and/or any `PathMaps`.
 
 3. **Verify with a dry run**
 
@@ -102,7 +101,7 @@ flowchart TD
 
     # Optional drive mapping: Jellyfin/Radarr path (left) -> local path (right)
     PathMaps                  = @{
-        "V:\media\movies" = "S:\media\movies"
+        "C:\media\movies" = "D:\media\movies"
     }
 
     # Tooling and download settings
@@ -114,7 +113,7 @@ flowchart TD
     DefaultCookiesFromBrowser = "Firefox"
     MaxHeight                 = 1080
     TrailerFormat             = "mp4"
-    CooldownSeconds           = 600
+    CooldownSeconds           = 60
     MaxCooldownSeconds        = 60
     UseRemoteEjs              = $true
 
