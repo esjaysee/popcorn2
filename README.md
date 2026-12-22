@@ -111,7 +111,7 @@ flowchart TD
     FfmpegPath                = "ffmpeg"
     FfprobePath               = "ffprobe"
     DefaultCookiesPath        = ""
-    DefaultCookiesFromBrowser = "Firefox"
+    DefaultCookiesFromBrowser = ""
     MaxHeight                 = 1080
     TrailerFormat             = "mp4"
     CooldownSeconds           = 60
@@ -138,7 +138,7 @@ flowchart TD
 | `PythonPath` | `"python"` | Fallback runner (`python -m yt_dlp`) if `yt-dlp` is missing or raises `ModuleNotFoundError`. |
 | `FfmpegPath` | `"ffmpeg"` | Command name or full path to `ffmpeg.exe`. Enables stream-copy merge progress bars (adds `-movflags +faststart` for `.mp4`). |
 | `FfprobePath` | `"ffprobe"` | Command name or full path to `ffprobe.exe` (auto-resolved next to `ffmpeg.exe`) for accurate merge progress percentages. |
-| `DefaultCookiesPath` | `""` | Optional path to a Netscape-format `cookies.txt` file for `yt-dlp`. |
+| `DefaultCookiesPath` | `""` | Optional path to a `cookies.txt` file for `yt-dlp`. |
 | `DefaultCookiesFromBrowser` | `""` | Browser name/profile for `--cookies-from-browser` (e.g., `Firefox`, `chrome`, `edge`, `brave`, or `chrome:Default`). **Ignored in Radarr mode** to prevent profile locks. |
 | `MaxHeight` | `1080` | Maximum video resolution height requested from `yt-dlp`. |
 | `TrailerFormat` | `"mp4"` | Output container format (`mp4` or `mkv`). |
