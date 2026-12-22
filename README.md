@@ -163,7 +163,7 @@ flowchart TD
 # Dry run with an alternate configuration file
 ./popcorn.ps1 -ConfigPath "D:\configs\4k.psd1" -DryRun
 
-# Force re-download using a Netscape cookies.txt file
+# Force re-download using a cookies.txt file
 ./popcorn.ps1 -CookiesPath "C:\tools\cookies.txt" -Force
 
 # Override browser cookie extraction for a single run
@@ -173,7 +173,7 @@ flowchart TD
 | Parameter | Type | Description |
 | :--- | :--- | :--- |
 | `-ConfigPath` | `string` | Custom path to a `.psd1` config file (defaults to `config.psd1` next to `popcorn.ps1`). |
-| `-CookiesPath` | `string` | Path to a Netscape-format `cookies.txt` file (overrides `DefaultCookiesPath`). |
+| `-CookiesPath` | `string` | Path to a  `cookies.txt` file (overrides `DefaultCookiesPath`). |
 | `-CookiesFromBrowser` | `string` | Browser name/profile for `--cookies-from-browser` (takes precedence over `-CookiesPath`). |
 | `-DryRun` | `switch` | Logs planned searches and output paths without running `yt-dlp`. |
 | `-Force` | `switch` | Downloads a trailer even if a matching `*-trailer*` file already exists. |
@@ -219,13 +219,12 @@ flowchart TD
 | :--- | :--- |
 | **Name** | `Popcorn` |
 | **Notification Triggers** | `On Import`, `On Upgrade` |
-| **Path** | `powershell.exe` |
-| **Arguments** | `-NoProfile -ExecutionPolicy Bypass -File "C:\path\to\popcorn.ps1"` |
+| **Path** | `c:\file_location\popcorn.ps1` |
 
 3. Click **Test** - `popcorn.ps1` handles `radarr_eventtype = Test` with an instant exit code `0` before clearing the console or resolving `yt-dlp`.
 
 > [!NOTE]
-> Radarr mode automatically skips `DefaultCookiesFromBrowser` to avoid browser profile locks under service contexts. Set `DefaultCookiesPath` to an exported Netscape `cookies.txt` file if Radarr needs authenticated `yt-dlp` requests.
+> Radarr mode automatically skips `DefaultCookiesFromBrowser` to avoid browser profile locks under service contexts. Set `DefaultCookiesPath` to an exported `cookies.txt` file if Radarr needs authenticated `yt-dlp` requests.
 
 ---
 
