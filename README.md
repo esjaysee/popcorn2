@@ -4,18 +4,6 @@
 
 *Local-first PowerShell suite powered by `yt-dlp`, `FFmpeg`, and `Deno` - zero YouTube Data API keys required.*
 
-[https://img.shields.io/badge/PowerShell-5.1%20%7C%207%2B-5391FE?style=for-the-badge&logo=powershell&logoColor=white]
-[https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white]
-[https://img.shields.io/badge/Jellyfin-12%2B-AA5CC3?style=for-the-badge&logo=jellyfin&logoColor=white]
-[https://img.shields.io/badge/Radarr-Hook%20Ready-FFC230?style=for-the-badge&logo=radarr&logoColor=black]
-
-[https://img.shields.io/badge/yt--dlp-stable%20%7C%20nightly-FF0000?style=flat-square&logo=youtube&logoColor=white]
-[https://img.shields.io/badge/FFmpeg-Stream%20Copy%20Merge-007808?style=flat-square&logo=ffmpeg&logoColor=white]
-[https://img.shields.io/badge/Deno-JS%20Runtime-000000?style=flat-square&logo=deno&logoColor=white]
-[https://img.shields.io/badge/YouTube%20API-Not%20Required-2EA043?style=flat-square]
-[https://img.shields.io/badge/Direct%20Downloads-SHA--256%20Verified-6F42C1?style=flat-square]
-[https://img.shields.io/badge/Output-MP4%20%7C%20MKV-0969DA?style=flat-square]
-
 [Overview](#overview) | [Architecture](#architecture) | [Quick Start](#quick-start) | [Configuration](#configuration) | [Usage](#usage) | [Radarr Integration](#radarr-integration) | [Troubleshooting](#troubleshooting)
 
 ---
