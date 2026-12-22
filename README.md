@@ -2,7 +2,7 @@
 
 **Dual-mode movie trailer automation for Jellyfin 12+ and Radarr**
 
-*Local-first PowerShell suite powered by `yt-dlp`, `FFmpeg`, and `Deno` - zero YouTube Data API keys required.*
+*Local-first PowerShell script powered by `yt-dlp`, `FFmpeg`, and `Deno` - this time YouTube Data API keys NOT required.*
 
 [Overview](#overview) | [Architecture](#architecture) | [Quick Start](#quick-start) | [Configuration](#configuration) | [Usage](#usage) | [Radarr Integration](#radarr-integration) | [Troubleshooting](#troubleshooting)
 
