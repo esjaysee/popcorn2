@@ -17,7 +17,7 @@ Popcorn automates local movie trailer acquisition for self-hosted media servers 
 | **Dual-Mode Engine** | Automatically switches between **Radarr Hook Mode** (`On Import`, `On Upgrade`, `Test`) and **Jellyfin Scan Mode** with zero manual flags. |
 | **Jellyfin 12+ Native** | Authenticates with the `Authorization: MediaBrowser Token="..."` header and auto-discovers folders from `/Library/VirtualFolders`. |
 | **Multi-PC Path Mapping** | Translates mapped drive prefixes between your Jellyfin/Radarr server and the script host using longest-prefix-first `PathMaps`. |
-| **Live Telemetry Bars** | Real-time console progress bars for `yt-dlp` downloads, `FFmpeg`/`ffprobe` stream-copy merges, API pagination, and batch cooldowns. |
+| **Live Progress Bars** | Real-time console progress bars for `yt-dlp` downloads, `FFmpeg`/`ffprobe` stream-copy merges, API pagination, and batch cooldowns. |
 | **Zero-Friction Setup** | `inc.ps1` installs and updates `yt-dlp`, `FFmpeg`, `ffprobe`, and `Deno` via `winget` or SHA-256 verified portable downloads. |
 | **Throttle and Fault Resilient** | Includes `ejs:github` remote components, cookie authentication, configurable cooldowns, and automatic format/Python fallback retries. |
 
