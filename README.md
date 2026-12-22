@@ -30,9 +30,6 @@ Popcorn automates local movie trailer acquisition for self-hosted media servers 
 | `popcorn.ps1` | **Main Trailer Grabber** | Dual-mode automation for Radarr custom scripts and Jellyfin library scans. |
 | `popcorn.log` | **Runtime Log** | Auto-created as ASCII in the script directory (append-only; non-fatal on write errors). |
 
-> [!IMPORTANT]
-> **Production Security Checklist:** Never commit a real `ApiKey` inside `config.psd1`. Keep a sanitized template in Git, or leave `ApiKey = ""` and supply the key via `$env:JELLYFIN_API_KEY`.
-
 ---
 
 ## Architecture
