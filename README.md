@@ -1,4 +1,4 @@
-# Popcorn
+# 🍿 Popcorn
 
 **Dual-mode movie trailer automation for Jellyfin 12+ and Radarr**
 
@@ -90,7 +90,7 @@ flowchart TD
 
 ## Configuration
 
-`popcorn.ps1` loads `config.psd1` from its own directory using `Import-PowerShellDataFile` (override with `-ConfigPath`).
+`popcorn.ps1` loads `config.psd1` from its own directory (override with `-ConfigPath`).
 
 ```powershell
 @{
@@ -99,7 +99,8 @@ flowchart TD
     ApiKey                    = ""   # Falls back to $env:JELLYFIN_API_KEY, then interactive prompt
     LibraryNames              = @("Movies")  # Use @() to auto-select all movie libraries
 
-    # Optional drive mapping: Jellyfin/Radarr path (left) -> local path (right)
+    # Optional drive mapping: Leave it blank inbetween the {} if you don't require Path Map.
+    Jellyfin/Radarr path (left) -> local path (right)
     PathMaps                  = @{
         "C:\media\movies" = "D:\media\movies"
     }
