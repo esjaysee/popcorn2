@@ -67,8 +67,8 @@ flowchart TD
 
    `inc.ps1` automatically selects `Direct` (if `.\bin\yt-dlp.exe` already exists), `Winget` (if available), or `Direct` portable downloads into `.\bin`.
 
-   > [!NOTE]
-   > If `inc.ps1` modifies your User `PATH`, **close and reopen PowerShell** before running `popcorn.ps1`.
+> [!NOTE]
+> If `inc.ps1` modifies your User `PATH`, **close and reopen PowerShell** before running `popcorn.ps1`.
 
 2. **Configure `config.psd1`**
 
