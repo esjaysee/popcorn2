@@ -62,7 +62,7 @@ flowchart TD
 1. **Install or update prerequisites**
 
    ```powershell
-   .\inc.ps1
+   ./inc.ps1
    ```
 
    `inc.ps1` automatically selects `Direct` (if `.\bin\yt-dlp.exe` already exists), `Winget` (if available), or `Direct` portable downloads into `.\bin`.
@@ -77,13 +77,13 @@ flowchart TD
 3. **Verify with a dry run**
 
    ```powershell
-   .\popcorn.ps1 -DryRun
+   ./popcorn.ps1 -DryRun
    ```
 
 4. **Execute the library scan**
 
    ```powershell
-   .\popcorn.ps1
+   ./popcorn.ps1
    ```
 
 ---
@@ -158,16 +158,16 @@ flowchart TD
 
 ```powershell
 # Standard Jellyfin library scan
-.\popcorn.ps1
+./popcorn.ps1
 
 # Dry run with an alternate configuration file
-.\popcorn.ps1 -ConfigPath "D:\configs\4k.psd1" -DryRun
+./popcorn.ps1 -ConfigPath "D:\configs\4k.psd1" -DryRun
 
 # Force re-download using a Netscape cookies.txt file
-.\popcorn.ps1 -CookiesPath "C:\tools\cookies.txt" -Force
+./popcorn.ps1 -CookiesPath "C:\tools\cookies.txt" -Force
 
 # Override browser cookie extraction for a single run
-.\popcorn.ps1 -CookiesFromBrowser "chrome:Default"
+./popcorn.ps1 -CookiesFromBrowser "chrome:Default"
 ```
 
 | Parameter | Type | Description |
@@ -178,20 +178,20 @@ flowchart TD
 | `-DryRun` | `switch` | Logs planned searches and output paths without running `yt-dlp`. |
 | `-Force` | `switch` | Downloads a trailer even if a matching `*-trailer*` file already exists. |
 
-### `req.ps1` - Prerequisite Installer and Updater
+### `inc.ps1` - Prerequisite Installer and Updater
 
 ```powershell
 # Auto-detect install method (Direct if bin\yt-dlp.exe exists, else Winget, else Direct)
-.\req.ps1
+./inc.ps1
 
 # Portable install into a custom directory without modifying User PATH
-.\req.ps1 -InstallMethod Direct -ToolsDir "C:\tools\popcorn-bin" -SkipPathUpdate
+./inc.ps1 -InstallMethod Direct -ToolsDir "C:\tools\popcorn-bin" -SkipPathUpdate
 
 # Install/upgrade yt-dlp nightly via winget and skip Deno
-.\req.ps1 -InstallMethod Winget -YtDlpChannel nightly -SkipDeno
+./inc.ps1 -InstallMethod Winget -YtDlpChannel nightly -SkipDeno
 
 # Force fresh downloads in Direct mode
-.\req.ps1 -InstallMethod Direct -Force
+./inc.ps1 -InstallMethod Direct -Force
 ```
 
 | Parameter | Allowed Values | Default | Description |
@@ -244,11 +244,11 @@ flowchart TD
 
 | Symptom | Resolution |
 | :--- | :--- |
-| `ModuleNotFoundError: No module named 'yt_dlp'` | `popcorn.ps1` retries once via `python -m yt_dlp`. For a permanent fix, run `.\req.ps1 -InstallMethod Direct` and remove or deprioritize any `Python*\Scripts\yt-dlp.exe` on `PATH`. |
+| `ModuleNotFoundError: No module named 'yt_dlp'` | `popcorn.ps1` retries once via `python -m yt_dlp`. For a permanent fix, run `.\inc.ps1 -InstallMethod Direct` and remove or deprioritize any `Python*\Scripts\yt-dlp.exe` on `PATH`. |
 | `Requested format is not available` | `popcorn.ps1` automatically retries once without `--format` using `yt-dlp`'s default format selection. |
-| YouTube `403` / bot-check sign-in prompt | Keep `UseRemoteEjs = $true`, install `Deno` via `req.ps1`, configure cookies (`DefaultCookiesFromBrowser` for scans or `DefaultCookiesPath` for Radarr), and raise `CooldownSeconds`. |
-| `ffmpeg not found` warning | `popcorn.ps1` falls back to `yt-dlp`'s built-in merge without the custom FFmpeg progress bar. Run `.\req.ps1` and reopen PowerShell. |
-| Execution policy blocked | Launch with `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\popcorn.ps1` (or `.\req.ps1`). |
+| YouTube `403` / bot-check sign-in prompt | Keep `UseRemoteEjs = $true`, install `Deno` via `inc.ps1`, configure cookies (`DefaultCookiesFromBrowser` for scans or `DefaultCookiesPath` for Radarr), and raise `CooldownSeconds`. |
+| `ffmpeg not found` warning | `popcorn.ps1` falls back to `yt-dlp`'s built-in merge without the custom FFmpeg progress bar. Run `.\inc.ps1` and reopen PowerShell. |
+| Execution policy blocked | Launch with `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\popcorn.ps1` (or `.\inc.ps1`). |
 | Jellyfin `401 Unauthorized` | Jellyfin 12+ requires `Authorization: MediaBrowser Token="..."`. Confirm `ApiKey` in `config.psd1` (or `$env:JELLYFIN_API_KEY`) matches an active key in **Dashboard -> API Keys**. |
 
 ---
