@@ -253,4 +253,4 @@ flowchart TD
 
 ---
 
-**Popcorn** | Automated Trailer Pipeline for Jellyfin 12+ and Radarr | [Back to top](#popcorn)
+Back to top](#popcorn)
