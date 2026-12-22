@@ -12,7 +12,7 @@
     FfmpegPath                = "ffmpeg" 
     FfprobePath               = "ffprobe"
     DefaultCookiesPath        = ""       
-    DefaultCookiesFromBrowser = "Firefox"
+    DefaultCookiesFromBrowser = ""
     MaxHeight                 = 1080     
     TrailerFormat             = "mp4"    
     CooldownSeconds           = 60     
