@@ -1,4 +1,4 @@
-# 🍿 Popcorn
+# 🍿 Popcorn 2
 
 **Dual-mode movie trailer automation for Jellyfin 12+ and Radarr**
 
