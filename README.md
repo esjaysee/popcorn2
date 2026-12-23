@@ -93,11 +93,13 @@ flowchart TD
 `popcorn.ps1` loads `config.psd1` from its own directory (override with `-ConfigPath`).
 
 ```powershell
+# Example config
+
 @{
     # Jellyfin connection
     JellyfinUrl               = "http://localhost:8096"
-    ApiKey                    = ""   # Falls back to $env:JELLYFIN_API_KEY, then interactive prompt
-    LibraryNames              = @("Movies")  # Use @() to auto-select all movie libraries
+    ApiKey                    = "abcdefghijklmnopqrstuvwxyz"   # Falls back to $env:JELLYFIN_API_KEY, then interactive prompt
+    LibraryNames              = @("Movies"  , "4k Movies")  # Use @() to auto-select all movie libraries
 
     # Optional drive mapping: Leave blank inbetween the {} if you don't require Path Mapping.
     Jellyfin/Radarr path (left) -> local path (right)
@@ -111,10 +113,10 @@ flowchart TD
     FfmpegPath                = "ffmpeg"
     FfprobePath               = "ffprobe"
     DefaultCookiesPath        = ""
-    DefaultCookiesFromBrowser = ""
+    DefaultCookiesFromBrowser = "firefoz"
     MaxHeight                 = 1080
     TrailerFormat             = "mp4"
-    CooldownSeconds           = 60
+    CooldownSeconds           = 300
     MaxCooldownSeconds        = 60
     UseRemoteEjs              = $true
 
