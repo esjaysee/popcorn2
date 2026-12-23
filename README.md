@@ -1,4 +1,4 @@
-# 🍿 Popcorn 2
+# 🍿 Popcorn 2 
 
 **Dual-mode movie trailer grabber for Jellyfin 12+ and Radarr**
 
