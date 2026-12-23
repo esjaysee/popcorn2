@@ -1,8 +1,6 @@
 # 🍿 Popcorn 2 
 
-**Dual-mode movie trailer grabber for Jellyfin 12+ and Radarr**
-
-*A PowerShell script powered by `yt-dlp`, `FFmpeg`, and `Deno`*
+**Dual-mode movie trailer grabber for Jellyfin 12+ and Radarr written in `Powershell` and powered by `yt-dlp`, `FFmpeg`, and `Deno`**
 
 [Overview](#overview) | [Architecture](#architecture) | [Quick Start](#quick-start) | [Configuration](#configuration) | [Usage](#usage) | [Radarr Integration](#radarr-integration) | [Troubleshooting](#troubleshooting)
 
