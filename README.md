@@ -252,5 +252,3 @@ flowchart TD
 | Jellyfin `401 Unauthorized` | Jellyfin 12+ requires `Authorization: MediaBrowser Token="..."`. Confirm `ApiKey` in `config.psd1` (or `$env:JELLYFIN_API_KEY`) matches an active key in **Dashboard -> API Keys**. |
 
 ---
-
-[Back to top](#popcorn)
